@@ -11,4 +11,3 @@ See:
 * Windows/Linux installer [https://github.com/RichardMorris/wallpaper/releases/tag/v1.8.5]
 
 
-![User Interface](naut/UI.png)
